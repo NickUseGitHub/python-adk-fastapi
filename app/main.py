@@ -1,6 +1,6 @@
 from fastapi import FastAPI
-from app.routes import helloWorld
+from app.routes import hello_world
 
 app = FastAPI()
 
-app.include_router(helloWorld.router, prefix="/api/hello-world")
+app.include_router(hello_world.router, prefix="/api/hello-world")

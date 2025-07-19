@@ -3,7 +3,7 @@ import uvicorn
 from app.main import app
 
 async def main():
-    config = uvicorn.Config("app.main:app", port=5000, log_level="info", reload=True, reload_dirs=["/app"])
+    config = uvicorn.Config("app.main:app", port=5000, log_level="info", reload=True)
     server = uvicorn.Server(config)
     await server.serve()
 
