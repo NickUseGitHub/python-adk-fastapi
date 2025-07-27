@@ -5,6 +5,7 @@ router = APIRouter()
 
 @router.get("/")
 async def greeting(
+    q: str,
     testObj: TestClass = Depends(TestClass)
 ):
-    return {"Hello": testObj.get_number()}
+    return {"Hello": f"q: {q} {testObj.get_number()}"}
