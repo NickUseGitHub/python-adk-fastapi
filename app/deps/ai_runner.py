@@ -10,8 +10,10 @@ APP_NAME = "MY_FIRST_AI"
 
 class AiRunner:
     def __init__(self):
+        print("AiRunner __init__ called!!")
+
         self._session_service_stateful = session_service_stateful
-        self.runner = runner = Runner(
+        self.runner = Runner(
             agent=root_agent,
             app_name=APP_NAME,
             session_service=self._session_service_stateful,
